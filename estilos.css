@@ -1,0 +1,204 @@
+* {
+    font-family: 'Poppins', sans-serif;
+    margin: 0;
+    padding: 0;
+}
+.contenedor{
+    margin: auto;
+    padding: auto;
+}
+#cabecera{
+    margin: auto;
+    background-position: center;
+    height: 100px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+.inicio{
+    margin: 10px;
+    padding: auto;
+}
+
+nav a {
+    color: blue;
+    text-decoration: blueviolet;
+    margin: 20px auto;
+    font-weight: normal;
+}
+
+nav a:hover {
+    max-width: 20px;
+    border-bottom: 2px solid white;
+}
+
+
+.nosotros {
+    margin: auto;
+    padding: 50px;
+    text-align: center;
+}
+
+.nosotros h2 {
+    font-style: italic;
+    font-size: 30px;
+    background-color: antiquewhite;
+    color: red;
+}
+
+.nosotros img {
+    display: flex;
+    flex-direction: initial;
+    justify-content: center;
+    gap: 15px;
+    margin-top: 20px;
+}
+.logo img{
+    gap: 30000px;
+    margin-top: 20000px;
+    width: 60000px;
+    height: 70000px;
+} 
+.nosotros img {
+    width: 250px;
+    border-radius: 10px;
+}
+#u1{
+    width: 300px;
+    height: 200px;
+}
+#u2{
+    margin: auto;
+    padding: 2%;
+    width: 4%;
+    height: 20%;
+}
+
+.blog {
+    padding: 50px;
+    text-align: left;
+}
+
+.blog img {
+    width: auto;
+    margin:  auto;
+    border-radius: 10px;
+}
+.galeria {
+    padding: 50px;
+    text-align: center;
+    display: flex;
+    justify-items: self-end;
+}
+
+.imagen {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+}
+
+.imagen img {
+    width: 90%;
+    border-radius: 10px;
+    transition: transform 1s;
+}
+
+.imagen img:hover {
+    transform: scale(3);
+}
+.videos {
+    text-align: center;
+    padding: 50px;
+}
+.video-container {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 30px;
+}
+#red {
+    background: black;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+footer{
+    background: whitesmoke;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+footer img {
+    width: 25px;
+    filter: invert(100%);
+    margin: 0 8px;
+}
+#tablas{
+    width: 80%;
+    border: 1px solid white;
+    margin: 20px auto;
+}
+table{
+    margin: auto;
+    margin-bottom: 20px;
+    border-collapse: collapse;
+}
+td{
+   background-color: black;
+   color: white; 
+   padding: 5px;
+   text-align: center;
+}
+th{
+    
+    padding: 5px;
+    color: black;
+}
+#formulario{
+    background-color: black;
+    color: black;
+    margin: auto;
+    margin-left: 10px;
+}
+#botones{
+    text-align: center;
+}
+.btn{
+    padding: 5px 10px;
+    background-color: black;
+    border: none;
+    color: whitesmoke;
+    border-radius: 5px;
+}
+.mapa h2{
+     font-style: italic;
+    font-size: 30px;
+    background-color: antiquewhite;
+    color: red;
+    text-align: center;
+}
+#mapa{
+    width: 80%;
+    margin: 20px auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px;
+}
+#googlemaps{
+    width: 65px;
+    height: 100%;
+    /*display: block;
+    margin: 0 auto;
+    max-width: 300px;
+    height: auto;
+    margin-left: auto;
+    margin-right: auto;*/
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
